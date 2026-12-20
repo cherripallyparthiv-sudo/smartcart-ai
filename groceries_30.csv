@@ -1,0 +1,31 @@
+item_group,category,brand,product_name,platform,pack_size,unit,price,mrp,in_stock
+Toned Milk (1 L),Dairy,Amul,Amul Taaza Toned Milk,Blinkit,1000,ml,56,58,True
+Toned Milk (1 L),Dairy,Amul,Amul Taaza Toned Milk,BigBasket,1000,ml,54,58,True
+Toned Milk (1 L),Dairy,Amul,Amul Taaza Toned Milk,Zepto,1000,ml,55,58,True
+Brown Bread (400 g),Bakery,Britannia,Britannia 100% Whole Wheat Bread,Blinkit,400,g,50,55,True
+Brown Bread (400 g),Bakery,Britannia,Britannia 100% Whole Wheat Bread,BigBasket,400,g,48,55,True
+Brown Bread (400 g),Bakery,Britannia,Britannia 100% Whole Wheat Bread,Zepto,400,g,52,55,True
+Basmati Rice (1 kg),Staples,India Gate,India Gate Classic Basmati Rice,Blinkit,1000,g,135,150,True
+Basmati Rice (1 kg),Staples,India Gate,India Gate Classic Basmati Rice,BigBasket,1000,g,125,150,True
+Basmati Rice (1 kg),Staples,India Gate,India Gate Classic Basmati Rice,Zepto,1000,g,139,150,True
+Wheat Atta (5 kg),Staples,Aashirvaad,Aashirvaad Shudh Chakki Atta,Blinkit,5000,g,245,270,True
+Wheat Atta (5 kg),Staples,Aashirvaad,Aashirvaad Shudh Chakki Atta,BigBasket,5000,g,235,270,True
+Wheat Atta (5 kg),Staples,Aashirvaad,Aashirvaad Shudh Chakki Atta,Zepto,5000,g,249,270,True
+Sunflower Oil (1 L),Staples,Freedom,Freedom Refined Sunflower Oil,Blinkit,1000,ml,148,165,True
+Sunflower Oil (1 L),Staples,Freedom,Freedom Refined Sunflower Oil,BigBasket,1000,ml,152,165,True
+Sunflower Oil (1 L),Staples,Freedom,Freedom Refined Sunflower Oil,Zepto,1000,ml,142,165,True
+Onion (1 kg),Produce,Fresh,Fresh Red Onion,Blinkit,1000,g,45,55,True
+Onion (1 kg),Produce,Fresh,Fresh Red Onion,BigBasket,1000,g,38,50,True
+Onion (1 kg),Produce,Fresh,Fresh Red Onion,Zepto,1000,g,42,52,True
+Potato (1 kg),Produce,Fresh,Fresh Potato,Blinkit,1000,g,34,42,True
+Potato (1 kg),Produce,Fresh,Fresh Potato,BigBasket,1000,g,32,40,True
+Potato (1 kg),Produce,Fresh,Fresh Potato,Zepto,1000,g,36,44,True
+Toor Dal (1 kg),Staples,Tata Sampann,Tata Sampann Unpolished Toor Dal,Blinkit,1000,g,185,210,True
+Toor Dal (1 kg),Staples,Tata Sampann,Tata Sampann Unpolished Toor Dal,BigBasket,1000,g,178,210,True
+Toor Dal (1 kg),Staples,Tata Sampann,Tata Sampann Unpolished Toor Dal,Zepto,1000,g,172,210,True
+Potato Chips (50 g),Snacks,Lay's,Lay's India's Magic Masala Chips,Blinkit,50,g,20,20,True
+Potato Chips (50 g),Snacks,Lay's,Lay's India's Magic Masala Chips,BigBasket,50,g,19,20,True
+Potato Chips (50 g),Snacks,Lay's,Lay's India's Magic Masala Chips,Zepto,50,g,20,20,True
+Milk Chocolate (60 g),Snacks,Cadbury,Cadbury Dairy Milk Silk,Blinkit,60,g,85,90,True
+Milk Chocolate (60 g),Snacks,Cadbury,Cadbury Dairy Milk Silk,BigBasket,60,g,80,90,True
+Milk Chocolate (60 g),Snacks,Cadbury,Cadbury Dairy Milk Silk,Zepto,60,g,78,90,True
